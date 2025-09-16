@@ -1,0 +1,123 @@
+/* Import Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Nunito&display=swap");
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* UTYLITY CLASSES */
+.nowrap {
+    white-space: nowrap;
+}
+
+/* GENERAL STYLES */
+html { scroll-behavior: smooth;}
+
+body {
+  font: 1.5rem "Nunito", sans-serif;
+  min-height: 100vh;
+  background-color: #475569;
+  background-image: radial-gradient(whitesmoke, #475569);
+  display: flex;
+  flex-direction: column;
+}
+
+header,
+footer {
+  position: sticky;                 /* keeps header/footer in place when scrolling */
+  background-color: #1e293b; /* example dark background */
+  color: whitesmoke;      /* text color */
+  text-align: center;
+}
+
+header {
+    top:0;
+}
+
+nav {
+  background-color: #fff;
+  padding: 0.5rem;
+  border-bottom: 2px solid #eee;
+  font-weight: bolder;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+nav a, nav:visited {
+    color: black;
+}
+
+nav a:hover, nav:focus {
+    color: hsla(hue, saturation, lightness, alpha);
+}
+
+main {
+  flex-grow: 1; /* main will expand to fill remaining space */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+footer {
+  position: fixed;   /* or 'sticky' if you prefer */
+  bottom: 8px;       /* add 'px' unit */
+  width: 100%;       /* usually desired for a footer */
+}
+
+.card {
+  scroll-margin-top: 8rem;
+  width: min(100%, 350px);
+  background-color: papayawhip;
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card figure {
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.card img {
+  border: 5px double #333;
+  border-radius: 50%;
+}
+
+.card figcaption {
+  font-weight: bolder;
+  font-size: 2rem;
+  margin: 1rem;
+  text-align: center;
+}
+
+
+@media screen and (min-width: 576px) {
+  main {
+    justify-content: center;
+    flex-flow: row wrap;
+    padding: 1rem;
+  }
+  .card {
+    width: min(100%, 400px);
+  }
+  .card:last-child {
+    order: -1;
+  }
+}
+  
+
+
